@@ -12,7 +12,7 @@ An interactive walkthrough of how a large language model serves a request: token
 ## How it was made
 I built this with coding agents while studying LLM inference after my M.Tech thesis. Each chapter lists its sources: the papers, the vLLM documentation (checked against vLLM 0.35.0 in December 2026) and the official model cards.
 
-The step-time and memory simulators are models, not benchmarks. Their settings are stated in the chapter where they are used.
+The simulators are models, not benchmarks. Their hardware settings come from published specifications, cited in the chapter. One setting is still assumed: the step-time model runs the GPU at 40% of its peak compute. It will be replaced by a measurement.
 
 ## Found a mistake?
 Open an issue, or write to ashwani.11803318@gmail.com.
