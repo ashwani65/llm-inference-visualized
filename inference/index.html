@@ -1979,7 +1979,7 @@ ATLAS.push(
  {"g": "Deployment topologies", "n": "KV transfer", "d": "Moving a finished prompt's KV from a prefill GPU to a decode GPU: 128 KiB per token on this page's model, so link speed matters.", "c": "disaggregation"},
  {"g": "Deployment topologies", "n": "Router", "d": "The front door that picks an instance for each request: round robin, least loaded, or prefix aware.", "c": "disaggregation"},
  {"g": "Deployment topologies", "n": "KV-centric scheduling", "d": "Choose instances by where the KV already is and what first-token time that implies. Mooncake (FAST 2025) built its scheduler around this."},
- {"g": "Deployment topologies", "n": "Shared KV store", "d": "An external KV cache layer that several engine instances read and write, across DRAM, disk and remote storage (LMCache is one)."},
+ {"g": "Deployment topologies", "n": "Shared KV store", "d": "An external KV cache layer that several engine instances read and write, so stored KV outlives one request and one engine (LMCache is one)."},
  {"g": "Deployment topologies", "n": "Model routing and cascades", "d": "Send easy prompts to a small model and hard ones to a large one. Cuts cost per request; the router's mistakes show up as quality loss."},
  {"g": "Deployment topologies", "n": "Multi-adapter serving", "d": "One base model in memory with many small LoRA adapters applied per request, so tenants with their own fine-tunes share a GPU."});
 ATLAS.push(
